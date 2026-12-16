@@ -1,0 +1,32 @@
+/* Start Speaking (Top) — Figma 644:11402 (1920 × 1080) */
+.s-contact { background: #1c2238; color: #fff; }
+.s-contact .c-waves { position: absolute; inset: 0; opacity: 0.3; }
+.s-contact .c-waves img { position: absolute; }
+.s-contact .c-glow { position: absolute; left: -991px; top: -79px; }
+.s-contact .c-ind { position: absolute; left: 40px; top: 485px; width: 16px; display: flex; flex-direction: column; gap: 14px; }
+.s-contact .c-ind i { display: block; height: 2px; background: #ffffff33; }
+.s-contact .c-ind i.on { background: #fff; }
+.s-contact .c-fade { position: absolute; left: 0; top: 701px; width: 1920px; height: 379px; background: linear-gradient(to bottom, #3375fe00, #3375fe); }
+
+.s-contact .c-head { position: absolute; left: 160px; top: 158px; width: 443px; display: flex; flex-direction: column; align-items: flex-start; gap: 48px; }
+.s-contact .c-head__txt { width: 100%; display: flex; flex-direction: column; gap: 28px; }
+.s-contact .c-head__top { width: 100%; display: flex; flex-direction: column; gap: 21px; }
+.s-contact .c-eyebrow { display: flex; align-items: center; gap: 6px; font-weight: 600; font-size: 16px; line-height: normal; letter-spacing: -0.32px; white-space: nowrap; }
+.s-contact .c-title { font-weight: 700; font-size: 52px; line-height: 1.32; letter-spacing: -1.04px; white-space: nowrap; }
+.s-contact .c-desc { font-weight: 400; font-size: 18px; line-height: 1.65; letter-spacing: -0.36px; white-space: nowrap; }
+.s-contact .c-btn { width: 168px; height: 60px; display: flex; align-items: center; gap: 12px; padding: 16px 24px 16px 28px; border-radius: 8px; overflow: clip; color: #fff; white-space: nowrap; line-height: normal;
+  background: linear-gradient(130.03deg, #2f6bff 0%, #3a86ff 41.923%, #3ee6c1 83.846%), #3375fe; }
+.s-contact .c-btn span { font-weight: 700; font-size: 17px; letter-spacing: -0.34px; }
+.s-contact .c-btn b { font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 22px; }
+
+.s-contact .c-card { position: absolute; height: 230px; background: #fff; border: 1px solid #e6e8ec; border-radius: 12px; overflow: clip; }
+.s-contact .c-card > * { position: absolute; }
+.s-contact .c-card__plus-bg { top: 23px; }
+.s-contact .c-card__plus { top: 26.5px; font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 20px; line-height: normal; color: #555; white-space: nowrap; }
+.s-contact .c-card__ic { left: 27px; top: 23px; width: 32px; height: 32px; border-radius: 26.182px; overflow: clip; box-shadow: 0 5.818px 14.545px #0095ff40;
+  background: linear-gradient(143.77deg, #19d3c5 20.163%, #0095ff 49.93%, #6b9afe 72.478%, #dcf17e 91.615%); }
+.s-contact .c-card__ic img { position: absolute; left: 6px; top: 6px; }
+.s-contact .c-card__ic img.is-brief { left: 6.737px; top: 6.22px; }
+.s-contact .c-card__t { left: 27px; top: 63px; font-weight: 600; font-size: 19px; line-height: normal; letter-spacing: -0.38px; color: #222; white-space: nowrap; }
+.s-contact .c-card__t.is-bold { font-weight: 700; }
+.s-contact .c-card__d { left: 27px; top: 177px; font-weight: 400; font-size: 15px; line-height: 1.6; letter-spacing: -0.3px; color: #555; white-space: nowrap; }

@@ -1,0 +1,80 @@
+/* 644:10162 06 How it works (B) — 1920 × 1513 */
+.s-works { background: #fff; }
+.s-works .w-head { position: absolute; left: 160px; top: 160px; width: 634px; }
+.s-works .w-eyebrow { display: flex; align-items: center; gap: 6px; height: 22px; font-size: 16px; font-weight: 600; line-height: 1.4; letter-spacing: -0.32px; color: #222; white-space: nowrap; }
+.s-works .w-title { margin-top: 28px; font-size: 56px; font-weight: 700; line-height: 1.2; letter-spacing: -1.12px; color: #222; white-space: nowrap; }
+.s-works .w-desc { margin-top: 28px; font-size: 20px; font-weight: 400; line-height: 1.6; letter-spacing: -0.4px; color: #555; white-space: nowrap; }
+.s-works .w-panel { position: absolute; left: 0; width: 1920px; height: 320px; background: #fff; border-top: 1px solid #e6e8ec; border-bottom: 1px solid #e6e8ec; overflow: clip; }
+.s-works .w-block { position: absolute; left: 0; top: -1px; width: 960px; height: 320px; }
+.s-works .w-no { position: absolute; left: 160px; top: 47px; font-family: 'Outfit', sans-serif; font-size: 16px; font-weight: 600; line-height: normal; letter-spacing: -0.32px; color: rgba(255, 255, 255, 0.6); white-space: nowrap; }
+.s-works .w-en { position: absolute; left: 160px; top: 209px; font-family: 'Outfit', sans-serif; font-size: 40px; font-weight: 600; line-height: normal; letter-spacing: -0.8px; color: #fff; white-space: nowrap; }
+.s-works .w-ko { position: absolute; left: 1020px; top: 47px; font-size: 17px; font-weight: 700; line-height: normal; letter-spacing: -0.34px; color: #222; white-space: nowrap; }
+.s-works .w-sub { position: absolute; left: 1020px; top: 231px; width: 300px; font-size: 17px; font-weight: 400; line-height: 1.65; letter-spacing: -0.34px; color: #555; }
+.s-works .w-vis { position: absolute; left: 1384px; top: 31px; width: 376px; height: 256px; border-radius: 28.2px; overflow: clip; }
+
+/* ---------- 모듈 (644:10197 · 644:10216 · 644:10228) — PNG 대신 HTML 로 그려 안쪽 요소에 모션 ---------- */
+.s-works .w-vis { background: #fff; }
+.s-works .w-vis p { margin: 0; }
+
+/* 01 가이드챗 (644:10197) */
+.s-works .wv-guided { background: linear-gradient(134.87deg, #b648ff -10.035%, #5b52c2 49.451%, #ff40cf 98.122%); }
+.s-works .wg-col { position: absolute; left: 85.07px; top: calc(50% + 0.05px); transform: translateY(-50%); width: 205.547px; display: flex; flex-direction: column; align-items: center; gap: 9.4px; }
+.s-works .wg-turn { width: 100%; display: flex; }
+.s-works .wg-q { display: block; width: 159.957px; height: 30.393px; border: 0.627px solid #e3eaf2; border-radius: 15.04px 15.04px 15.04px 5.013px; background: #ffffffd1; box-shadow: 0 2.507px 10.027px #142e660f; overflow: hidden; position: relative; }
+.s-works .wg-q::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, 0.9) 50%, transparent 80%); transform: translateX(-100%); }
+.s-works .wg-hint { font-size: 8.773px; font-weight: 600; line-height: 1.4; letter-spacing: -0.1755px; color: #fff; text-align: center; white-space: nowrap; }
+.s-works .wg-target { align-self: flex-end; width: 199.28px; display: flex; flex-direction: column; gap: 5.013px; padding: 7.52px 10.027px; background: #fff; border: 0.94px solid #3070f5; border-radius: 15.04px 15.04px 4.7px 15.04px; filter: drop-shadow(0 3.76px 6.267px #3070f52e); }
+.s-works .wg-en { display: flex; flex-wrap: wrap; align-items: center; gap: 3.76px; }
+.s-works .wg-blank { position: relative; display: block; width: 35.093px; height: 25.067px; border-radius: 7.52px; background: #eff4f9; }
+.s-works .wg-blank.is-active { background: #fff; border: 0.94px solid #3070f5; }
+.s-works .wg-caret { position: absolute; left: 50%; top: 6px; width: 1px; height: 12px; margin-left: -0.5px; background: #3070f5; }
+.s-works .wg-word { width: 86.48px; font-size: 12.533px; font-weight: 700; line-height: 1.5; letter-spacing: -0.2507px; color: #0e1a2b; }
+.s-works .wg-next { font-size: 10.027px; font-weight: 500; line-height: 1.5; letter-spacing: -0.2005px; color: #0e1a2b; }
+.s-works .wg-ko { font-size: 8.147px; font-weight: 400; line-height: 1.45; letter-spacing: -0.1629px; color: #4d5770; opacity: 0.85; white-space: nowrap; }
+
+/* 02 AI 대화 (644:10216) */
+.s-works .wv-ai { background: linear-gradient(135.61deg, #31a2dd 1.432%, #55c99f 55.644%, #d2c125 100%); }
+.s-works .wa-col { position: absolute; left: 50%; top: calc(50% + 0.33px); transform: translate(-50%, -50%); width: 197.4px; display: flex; flex-direction: column; gap: 7.222px; }
+.s-works .wa-ai, .s-works .wa-me { border: 0.602px solid #e3eaf2; background: #ffffffd1; filter: drop-shadow(0 2.407px 4.815px #142e660f); padding: 7.222px 9.629px; }
+.s-works .wa-ai { width: 174.53px; display: flex; flex-direction: column; align-items: flex-start; gap: 4.815px; border-radius: 14.1px 14.1px 14.1px 4.7px; }
+.s-works .wa-sent { width: 100%; display: flex; gap: 4.815px; align-items: flex-start; }
+.s-works .wa-sent img { flex: none; width: 12.037px; height: 12.037px; }
+.s-works .wa-sent p, .s-works .wa-me p { font-size: 9.027px; font-weight: 400; line-height: 1.5; letter-spacing: -0.2708px; color: #0e1a2b; }
+.s-works .wa-tr { padding: 3.009px 7.222px; border: 0.602px solid #e3eaf2; border-radius: 999px; background: #fff; font-size: 7.222px; font-weight: 500; line-height: 1.35; letter-spacing: -0.1444px; color: #0e1a2b; white-space: nowrap; }
+.s-works .wa-turn { height: 42.128px; display: flex; justify-content: flex-end; }
+.s-works .wa-me { width: 169.716px; border-radius: 14.1px 14.1px 4.7px 14.1px; }
+.s-works .wa-me p { width: 150.457px; }
+
+/* 03 릴레이 (644:10228): 요소 좌표 = Figma 644:10232(305 × 371.78, 가운데) 기준 + (36, -58) */
+.s-works .wr-bg { position: absolute; left: -127px; top: -134px; width: 630px; height: 524px; }
+.s-works .wr-cardwrap { position: absolute; left: 44.26px; top: 41.83px; width: 296.769px; height: 171.686px; display: flex; align-items: center; justify-content: center; }
+.s-works .wr-card { flex: none; width: 289.165px; transform: rotate(2.91deg); display: flex; flex-direction: column; align-items: flex-start; gap: 12.975px; padding: 18.536px; background: #fff; border: 1.854px solid #e3eaf2; border-radius: 22.243px 22.243px 22.243px 5.561px; filter: drop-shadow(0 9.268px 11.122px #2f6bff1f); }
+.s-works .wr-en { font-size: 20.39px; font-weight: 700; line-height: 1.25; letter-spacing: -0.4078px; color: #0e1a2b; white-space: nowrap; }
+.s-works .wr-blank { width: 248.385px; height: 44.487px; display: flex; align-items: center; justify-content: center; padding: 0 12.975px; border: 1.39px solid #3070f5; border-radius: 11.122px; background: #fff; }
+.s-works .wr-blank p { font-size: 16.524px; font-weight: 700; line-height: 1.5; letter-spacing: -0.3305px; color: #4d5770; white-space: nowrap; }
+.s-works .wr-ko { font-size: 13.902px; font-weight: 400; line-height: 1.5; letter-spacing: -0.4171px; color: #4d5770; white-space: nowrap; }
+.s-works .wr-line { position: absolute; }
+.s-works .wr-line1 { left: calc(265.95px - 1.033px); top: calc(37.01px - 1.032px); width: 15.835px; height: 30.982px; }
+.s-works .wr-line2 { left: calc(203.3px - 1.033px); top: calc(186.76px - 1.032px); width: 56.112px; height: 49.344px; }
+.s-works .wr-tag { position: absolute; height: 30.293px; padding: 6.88px 13.77px 0; border-radius: 15.147px; font-size: 13.77px; font-weight: 700; line-height: normal; color: #fff; white-space: nowrap; filter: drop-shadow(0 4.131px 4.819px #1a339940); }
+.s-works .wr-tag1 { left: 210.88px; top: 6.72px; width: 101.208px; background: #2563eb; }
+.s-works .wr-tag2 { left: 148.22px; top: 220.15px; width: 83.995px; background: #0b84ff; }
+
+/* ---------- 모듈 속 반복 모션: .is-play 일 때만 재생 (motion.js 가 패널이 화면에 있을 때 붙임) ---------- */
+.s-works .w-vis *, .s-works .w-vis *::after { animation-play-state: paused; }
+.s-works .w-vis.is-play *, .s-works .w-vis.is-play *::after { animation-play-state: running; }
+
+/* 01 가이드챗: 질문 말풍선에 빛이 지나가고, 활성 빈칸에 커서가 깜빡이며 테두리가 숨 쉼, 답 말풍선은 살짝 떠 있음 */
+.s-works .wg-q::after { animation: wgShine 2.6s cubic-bezier(.45, 0, .2, 1) infinite; }
+.s-works .wg-caret { animation: wgCaret 1s steps(1) infinite; }
+.s-works .wg-blank.is-active { animation: wgPulse 2s ease-in-out infinite; }
+.s-works .wg-target { animation: floatY 3.6s ease-in-out infinite; }
+@keyframes wgShine { 0% { transform: translateX(-100%); } 60%, 100% { transform: translateX(100%); } }
+@keyframes wgCaret { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+@keyframes wgPulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(48, 112, 245, 0); } 50% { box-shadow: 0 0 0 3px rgba(48, 112, 245, 0.22); } }
+@keyframes floatY { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+
+/* 02 AI 대화 · 03 릴레이: 순서가 있는 장면이라 motion.js 의 GSAP 타임라인(aiLoop · relayLoop)으로 재생 */
+
+
+@media (prefers-reduced-motion: reduce) { .s-works .w-vis *, .s-works .w-vis *::after { animation: none !important; } }

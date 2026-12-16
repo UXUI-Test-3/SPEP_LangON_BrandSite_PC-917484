@@ -1,0 +1,24 @@
+/* 10 Footer (B) — Figma 644:11462 (1920 × 497) */
+.s-footer { background: linear-gradient(#0003, #0003), #3375fe; color: #fff; }
+.s-footer .f-fade { position: absolute; left: 0; top: 0; width: 1920px; height: 379px; background: linear-gradient(to top, #3375fe00, #3375fe); }
+.s-footer .f-glow { position: absolute; left: 345px; top: -80px; }
+.s-footer .f-left { position: absolute; left: 160px; top: 70px; width: 460px; display: flex; flex-direction: column; gap: 162px; }
+.s-footer .f-left__top { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.s-footer .f-logo { width: 325.091px; height: 100px; display: flex; align-items: center; }
+.s-footer .f-family { width: 197px; height: 58px; display: flex; align-items: center; gap: 10px; padding: 14px 20px 14px 30px; border-radius: 9px; background: #f3f4f6; cursor: pointer; }
+.s-footer .f-family span { font-weight: 600; font-size: 20px; line-height: 24px; letter-spacing: -0.4px; color: #333840; white-space: nowrap; }
+.s-footer .f-copy { font-weight: 500; font-size: 14px; line-height: 17px; letter-spacing: -0.28px; opacity: 0.7; }
+
+.s-footer .f-right { position: absolute; left: 1195px; top: 61px; width: 565px; display: flex; flex-direction: column; align-items: flex-start; gap: 40px; font-weight: 500; line-height: normal; }
+.s-footer .f-cols { display: flex; gap: 60px; }
+.s-footer .f-col { display: flex; flex-direction: column; gap: 20px; }
+.s-footer .f-col:nth-child(1) { width: 99px; } .s-footer .f-col:nth-child(2) { width: 91px; } .s-footer .f-col:nth-child(3) { width: 255px; }
+.s-footer .f-col__h { font-size: 14px; line-height: 17px; letter-spacing: -0.28px; opacity: 0.7; }
+.s-footer .f-col__l { display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 19px; letter-spacing: -0.32px; white-space: nowrap; }
+.s-footer .f-info { display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 17px; letter-spacing: -0.28px; white-space: nowrap; }
+.s-footer .f-info p { opacity: 0.7; }
+.s-footer .f-info__row { display: flex; align-items: center; gap: 6px; }
+.s-footer .f-info__row i { display: block; width: 1px; height: 12px; background: #ffffffb3; }
+.s-footer .f-links { display: flex; align-items: center; gap: 20px; font-size: 14px; line-height: 17px; letter-spacing: -0.28px; white-space: nowrap; }
+.s-footer .f-links a { opacity: 0.7; }
+.s-footer .f-links a.is-strong { font-weight: 600; opacity: 1; }

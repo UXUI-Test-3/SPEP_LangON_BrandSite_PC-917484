@@ -1,0 +1,57 @@
+/* Figma 644:10055 비교 */
+/* 고정 장면: 1446 프레임을 카드(465~1296) 가운데가 화면 가운데에 오도록 붙여 둠 → 1500px 동안 OFF → ON */
+.s-compare { background: #f3f3f4; height: calc(1446px + 1500px); overflow: visible; }
+.s-compare .cp-frame { position: sticky; top: calc(var(--vhd, 1080px) / 2 - 880.5px); height: 1446px; overflow: clip; }
+.s-compare p { margin: 0; }
+.s-compare .cp-head { position: absolute; left: 643px; top: 150px; width: 634px; display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center; }
+.s-compare .cp-eyebrow { display: flex; align-items: center; gap: 6px; font-weight: 600; font-size: 16px; line-height: normal; letter-spacing: -0.32px; color: #222; white-space: nowrap; }
+.s-compare .cp-title { font-weight: 700; font-size: 52px; line-height: 1.32; letter-spacing: -1.04px; color: #222; white-space: nowrap; }
+.s-compare .cp-desc { font-weight: 400; font-size: 18px; line-height: 1.65; letter-spacing: -0.36px; color: #555; white-space: nowrap; }
+
+.s-compare .cp-card { position: absolute; left: 360px; top: 465px; width: 1200px; height: 831px; padding: 32px 48px; display: flex; flex-direction: column; gap: 48px; background: #fff; border-radius: 60px; overflow: clip; }
+.s-compare .cp-bar { display: flex; align-items: center; justify-content: space-between; height: 52px; flex-shrink: 0; }
+.s-compare .cp-bar-label { font-weight: 700; font-size: 24px; line-height: 1.3; color: #767c8c; white-space: nowrap; }
+.s-compare .cp-bar-label { display: grid; }
+.s-compare .cp-bar-label > span { grid-area: 1 / 1; }
+.s-compare .cp-bar-label .is-on { opacity: 0; visibility: hidden; }
+/* 토글: OFF(회색, 노브 왼쪽 중심 25.2) → ON(#2F6BFF, 노브 오른쪽 중심 64.8) */
+.s-compare .cp-tg { position: relative; width: 90px; height: 52px; border-radius: 26px; background: #d1d5db; }
+.s-compare .cp-tg i { position: absolute; left: 5.2px; top: 6px; width: 40px; height: 40px; border-radius: 999px; background: #fff; box-shadow: 0 2px 6px rgba(28, 33, 56, 0.12); }
+.s-compare .cp-tg:focus-visible { outline: 3px solid #8fb2ff; outline-offset: 3px; }
+
+.s-compare .cp-panel { height: 667px; flex-shrink: 0; padding: 52px 48px; display: flex; flex-direction: column; gap: 80px; background: #e9eaee; border-radius: 40px; overflow: clip; }
+.s-compare .cp-panel-title { font-weight: 700; font-size: 36px; line-height: 1.4; color: #8a90a0; white-space: nowrap; }
+.s-compare .cp-stack { position: relative; flex: 1 0 0; width: 100%; }
+.s-compare .cp-behind { position: absolute; border-radius: 27.096px; box-shadow: 0 8.129px 21.676px 0 #1c21380d; }
+.s-compare .cp-behind-1 { left: 98.33px; top: 0; width: 828.952px; height: 292.355px; background: #f8f8fa; }
+.s-compare .cp-behind-2 { left: 49.17px; top: 44px; width: 926.476px; height: 315.744px; background: #fbfbfc; }
+.s-compare .cp-flash { position: absolute; left: 0; bottom: 0; width: 1024px; height: 345px; padding: 36px; display: flex; flex-direction: column; gap: 44px; background: #fff; border-radius: 29.805px; box-shadow: 0 8.129px 10.838px 0 #1c21380d; line-height: 1.4; }
+.s-compare .cp-flash-key { display: flex; flex-direction: column; gap: 22px; }
+.s-compare .cp-label { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 1.28px; color: #8a91a8; }
+.s-compare .cp-key-body { display: flex; flex-direction: column; gap: 12px; }
+.s-compare .cp-key { font-weight: 800; font-size: 34px; letter-spacing: -0.34px; color: #4e5675; }
+.s-compare .cp-mean { font-weight: 400; font-size: 20px; color: #8a91a8; }
+.s-compare .cp-flash-ex { display: flex; flex-direction: column; gap: 12.193px; color: #8a91a8; }
+.s-compare .cp-ex-body { display: flex; flex-direction: column; gap: 8px; font-weight: 400; font-size: 18px; }
+
+.s-compare .cp-ind { position: absolute; left: 40px; top: 658px; width: 16px; display: flex; flex-direction: column; gap: 14px; }
+.s-compare .cp-ind i { display: block; width: 16px; height: 2px; background: #33384033; }
+.s-compare .cp-ind i.on { background: #333840; }
+
+/* ON 상태 패널 (644:11652) — 같은 자리에서 왼쪽부터 clip-path 로 차오름 */
+.s-compare .cp-on { position: absolute; left: 48px; top: 132px; width: 1104px; height: 667px; padding: 52px 48px; border-radius: 40px; overflow: clip;
+  background: linear-gradient(116.41deg, #2f6bff 0%, #3a86ff 41.923%, #3ee6c1 83.846%); clip-path: inset(0 1104px 0 0); }
+.s-compare .cp-on-title { font-weight: 700; font-size: 36px; line-height: 1.4; color: #fff; white-space: nowrap; }
+.s-compare .cp-on-card { position: absolute; left: 48px; top: 182px; width: 1024px; height: 433px; background: #fff; border-radius: 29.805px; filter: drop-shadow(0 8.129px 10.838px #1c21380d); }
+.s-compare .cp-on-photo { position: absolute; left: 60px; top: 60px; width: 483px; height: 313px; border-radius: 59.32px; overflow: clip; }
+.s-compare .cp-on-photo img { width: 100%; height: 100%; object-fit: cover; }
+.s-compare .cp-on-pill { position: absolute; left: 24px; top: 24px; padding: 24px 46px; border-radius: 999px; background: #2967ff; font-weight: 700; font-size: 29px; line-height: normal; letter-spacing: -0.58px; color: #fff; white-space: nowrap; }
+.s-compare .cp-on-bubble { position: absolute; left: 502px; top: 89px; width: 499.036px; height: 247.122px; padding: 38.335px 90.361px; display: flex; flex-direction: column; gap: 13.691px; border-radius: 683.865px; background: #2967ff; color: #fff; }
+.s-compare .cp-on-label { font-weight: 700; font-size: 11.637px; line-height: 1.4; letter-spacing: 0.6982px; white-space: nowrap; }
+.s-compare .cp-on-en { font-weight: 700; font-size: 32.858px; line-height: 1.2; letter-spacing: -0.6572px; white-space: nowrap; }
+.s-compare .cp-on-en span { color: #9af5dd; }
+.s-compare .cp-on-ko { font-weight: 500; font-size: 14.376px; line-height: 1.4; letter-spacing: -0.2875px; white-space: nowrap; }
+.s-compare .cp-on-tail { position: absolute; left: 347.07px; top: 230.01px; width: 55.298px; height: 36.865px; }
+/* 경계 빛줄기 (644:11620 Light beam 220 × 667 + 644:11621 core 4px) */
+.s-compare .cp-beam { position: absolute; left: -172px; top: 132px; width: 220px; height: 667px; opacity: 0; pointer-events: none;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.45) 70%, rgba(154, 245, 221, 0.95) 98.2%, rgba(255, 255, 255, 0) 100%); }

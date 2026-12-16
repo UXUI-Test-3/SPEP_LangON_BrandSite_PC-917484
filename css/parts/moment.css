@@ -1,0 +1,117 @@
+/* 644:10262 09 Domain · 순간별 영어 — 1920 × 1095 */
+/* 고정 장면: 1095 프레임을 화면 가운데에 붙여 두고 1100px 동안 겹친 카드 → 4장으로 펼침 */
+.s-moment { background: #f7faff; height: calc(1095px + 1100px); overflow: visible; }
+.s-moment .m-frame { position: sticky; top: calc((var(--vhd, 1080px) - 1095px) / 2); height: 1095px; overflow: clip; }
+.s-moment .m-head { position: absolute; left: 621px; top: 160px; width: 678px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
+.s-moment .m-eyebrow { display: flex; align-items: center; gap: 6px; height: 22px; font-size: 16px; font-weight: 600; line-height: 1.4; letter-spacing: -0.32px; color: #222; white-space: nowrap; }
+.s-moment .m-title { font-size: 56px; font-weight: 700; line-height: 67px; letter-spacing: -1.12px; color: #000; white-space: nowrap; }
+.s-moment .m-desc { font-size: 20px; font-weight: 400; line-height: 1.65; letter-spacing: -0.4px; color: #5b6488; white-space: nowrap; }
+.s-moment .m-cards { position: absolute; left: 160px; top: 475px; width: 1600px; height: 460px; }
+.s-moment .m-card { position: absolute; top: 0; width: 382px; height: 460px; border-radius: 60px; overflow: clip; background: linear-gradient(180deg, #122a9e 0%, #0d0a2b 100%);
+  /* 펼치는 동안(회전 · 이동) 안쪽 그림 레이어가 둥근 모서리 밖으로 새지 않도록 clip-path 로 한 번 더 자름 */
+  clip-path: inset(0 round 60px); isolation: isolate; backface-visibility: hidden; }
+.s-moment .m-ill { position: absolute; }
+.s-moment .m-copy { position: absolute; left: 40px; top: 269px; width: 302px; }
+.s-moment .m-en { font-size: 16px; font-weight: 600; line-height: normal; color: #87aaff; white-space: nowrap; }
+.s-moment .m-ko { margin-top: 8px; font-size: 34px; font-weight: 700; line-height: 1.3; letter-spacing: -0.34px; color: #fff; }
+.s-moment .m-txt { margin-top: 18px; font-size: 18px; font-weight: 400; line-height: normal; color: #fff; }
+.s-moment .m-ind { position: absolute; left: 40px; top: 483px; width: 16px; display: flex; flex-direction: column; gap: 14px; }
+.s-moment .m-ind i { display: block; width: 16px; height: 2px; background: rgba(51, 56, 64, 0.2); }
+.s-moment .m-ind i.is-on { background: #333840; }
+/* Figma 렌더와 1px 세로 오차 보정 (Pretendard 글리프 배치 차이) */
+.s-moment .m-eyebrow, .s-moment .m-desc { position: relative; top: 1px; }
+/* 겹친 상태의 뒤 카드 (657:3819): 기존 그라디언트 위 50% 검정 */
+.s-moment .m-shade { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.5); opacity: 0; pointer-events: none; }
+
+/* ---------- 카드 그래픽 (644:10271 · 644:10291 · 644:11260 · 644:11289) — PNG 대신 HTML, 그래픽만 은은하게 반복 ---------- */
+.s-moment .m-ill p { margin: 0; }
+/* Daily: Figma 'IMAGE' 프레임(7, -68, 367.92 × 352) 기준 */
+.s-moment .md-art { left: 7px; top: -68px; width: 367.92px; height: 352px; overflow: clip; border-radius: 17.688px; }
+.s-moment .md-wrap { position: absolute; display: flex; align-items: center; justify-content: center; }
+.s-moment .md-card { position: relative; flex: none; display: flex; flex-direction: column; align-items: flex-start; gap: 8.225px; padding: 13.709px 16.45px 16.45px; border: 1.371px solid #fff; border-radius: 24.675px; background: #ffffffdb; backdrop-filter: blur(8.225px); -webkit-backdrop-filter: blur(8.225px); filter: drop-shadow(0 16.45px 18.507px #0d1a5929); }
+.s-moment .md-card.is-back { width: 213.853px; rotate: 6deg; opacity: 0.4; filter: blur(2.653px) drop-shadow(0 16.45px 18.507px #0d1a5929); }
+.s-moment .md-card.is-mid { width: 213.853px; rotate: -5deg; filter: blur(0.884px) drop-shadow(0 16.45px 18.507px #0d1a5929); }
+.s-moment .md-card.is-front { rotate: 3.39deg; }
+.s-moment .md-tag { padding: 4.113px 12.338px; border-radius: 10.967px; font-size: 15.079px; font-weight: 700; line-height: 1.2; color: #fff; white-space: nowrap; }
+.s-moment .md-txt { font-size: 18.507px; font-weight: 500; line-height: 1.35; color: #15233d; white-space: nowrap; }
+
+/* Business: 카드 좌표로 환산한 Figma Art 위치 */
+.s-moment .mb-art { left: 0; top: 0; width: 382px; height: 270px; }
+.s-moment .mb-map { position: absolute; left: -12.04px; top: -70.47px; width: 404.698px; height: 280.175px; }
+.s-moment .mb-route { position: absolute; left: -12.04px; top: -39.34px; width: 404.698px; height: 207.537px; overflow: visible; }
+.s-moment .mb-route__line { stroke-dasharray: 1; stroke-dashoffset: 0; }
+.s-moment .mb-node { position: absolute; width: 35.281px; height: 35.281px; border-radius: 999px; }
+.s-moment .mb-node img { width: 100%; height: 100%; }
+.s-moment .mb-node::before { content: ''; position: absolute; inset: 0; border-radius: 999px; border: 2px solid rgba(143, 178, 255, 0.7); opacity: 0; }
+.s-moment .mb-node1 { left: 79.28px; top: 70.66px; }
+.s-moment .mb-node2 { left: 259.83px; top: 39.53px; }
+.s-moment .mb-recap { position: absolute; left: 14.87px; top: 148.5px; width: 348.278px; height: 118.829px; }
+
+/* Job · Industry */
+.s-moment .mj-art { left: 0; top: 0; width: 382px; height: 260px; }
+.s-moment .mj-row { position: absolute; display: flex; gap: 8px; }
+.s-moment .mj-chip { padding: 8px 16px; border: 1px solid #ffffff2e; border-radius: 999px; background: #ffffff14; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); font-size: 15px; font-weight: 600; line-height: normal; letter-spacing: -0.3px; color: #ffffffb3; white-space: nowrap; }
+.s-moment .mj-chip.is-on { background: #2f6bff; border-color: #ffffff99; box-shadow: 0 8px 20px #2e6bff73; font-weight: 700; color: #fff; }
+.s-moment .mj-wrap { position: absolute; left: 43.84px; top: 138px; width: 299.348px; height: 110.076px; display: flex; align-items: center; justify-content: center; }
+.s-moment .mj-card { flex: none; rotate: 4deg; display: flex; flex-direction: column; align-items: flex-start; gap: 9px; padding: 15px 18px; border: 1.4px solid #fff; border-radius: 24px; background: #ffffffe6; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 16px 37px #0d1a5933; }
+.s-moment .mj-tag { padding: 4px 12px; border-radius: 12px; background: #2f6bff; font-size: 15px; font-weight: 700; line-height: normal; color: #fff; white-space: nowrap; }
+.s-moment .mj-txt { font-size: 18.5px; font-weight: 500; line-height: normal; letter-spacing: -0.37px; color: #15233d; white-space: nowrap; }
+
+/* Test prep: 'IMAGE' 프레임(32, -16, 317.749 × 304) 기준 */
+.s-moment .mt-art { left: 32px; top: -16px; width: 317.749px; height: 304px; overflow: clip; border-radius: 15.276px; }
+.s-moment .mt-wave { position: absolute; left: 152px; top: 224.566px; width: 165.494px; height: 63.652px; transform: scaleX(-1); }
+.s-moment .mt-wave__svg { width: 100%; height: 100%; overflow: visible; }
+.s-moment .mt-wave__svg path { transform-box: fill-box; transform-origin: 50% 50%; }
+.s-moment .mt-wrap { position: absolute; left: 14.51px; top: 38.186px; width: 190.384px; height: 227.778px; display: flex; align-items: center; justify-content: center; }
+.s-moment .mt-card { flex: none; rotate: -4.48deg; display: flex; flex-direction: column; align-items: flex-start; gap: 9.166px; padding: 15.276px 16.804px; border: 0.764px solid #fff; border-radius: 18.332px; background: #ffffffdb; backdrop-filter: blur(4.583px); -webkit-backdrop-filter: blur(4.583px); filter: drop-shadow(0 9.166px 10.312px #0d1a5929); }
+.s-moment .mt-q { display: flex; align-items: center; justify-content: center; height: 17.568px; padding: 0 7.638px; border-radius: 999px; background: #2f6bff; font-size: 9.166px; font-weight: 700; line-height: normal; color: #fff; }
+.s-moment .mt-ques { font-size: 12.985px; font-weight: 700; line-height: normal; color: #1c2238; white-space: nowrap; }
+.s-moment .mt-opts { width: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 7.638px; }
+.s-moment .mt-opt { width: 100%; display: flex; align-items: center; gap: 9.166px; padding: 7.638px; border-radius: 10.693px; background: #ffffff8c; }
+.s-moment .mt-opt.is-on { width: auto; padding: 5.347px 7.638px; border: 1.528px solid #2f6bff; background: #2f6bff24; }
+.s-moment .mt-badge { flex: none; display: flex; align-items: center; justify-content: center; width: 19.859px; height: 19.095px; border-radius: 999px; background: #dadce5; font-size: 9.93px; font-weight: 700; line-height: normal; color: #4e5675; }
+.s-moment .mt-opt.is-on .mt-badge { background: #2f6bff; color: #fff; }
+.s-moment .mt-lines { display: flex; flex-direction: column; gap: 4.583px; }
+.s-moment .mt-lines i { display: block; height: 4.583px; border-radius: 2.291px; background: #8a91a84d; }
+.s-moment .mt-opt.is-on .mt-lines i { background: #2f6bff73; }
+
+/* ---------- 그래픽 반복 모션: #moment 가 화면에 있을 때만 (.is-play) · 하단 텍스트(.m-copy)는 움직이지 않음 ---------- */
+.s-moment .m-ill *, .s-moment .m-ill *::before { animation-play-state: paused; }
+.s-moment.is-play .m-ill *, .s-moment.is-play .m-ill *::before { animation-play-state: running; }
+@keyframes mFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(var(--fy, -5px)); } }
+@keyframes mSway { 0%, 100% { transform: translate(0, 0) rotate(0deg); } 50% { transform: translate(var(--sx, 0px), var(--fy, -5px)) rotate(var(--sr, 1deg)); } }
+/* Daily: 세 카드가 서로 다른 박자로 떠 있음 (뒤 카드는 더 천천히, 더 멀리) */
+.s-moment .md-w1 { --fy: 6px; --sx: -4px; --sr: -1.2deg; animation: mSway 6.4s ease-in-out infinite; }
+.s-moment .md-w2 { --fy: -6px; --sx: 3px; --sr: 1deg; animation: mSway 5.2s ease-in-out -1.6s infinite; }
+.s-moment .md-w3 { --fy: -5px; --sx: 0px; --sr: -0.8deg; animation: mSway 4.6s ease-in-out -0.6s infinite; }
+/* Business: 경로선이 회의 → 이메일로 그려지고, 노드에 물결이 퍼지며 요약 카드가 떠 있음 */
+.s-moment .mb-route__line { animation: mbDraw 4.8s cubic-bezier(.45, 0, .2, 1) infinite; }
+.s-moment .mb-node1::before { animation: mbRing 4.8s ease-out infinite; }
+.s-moment .mb-node2::before { animation: mbRing 4.8s ease-out 1.6s infinite; }
+.s-moment .mb-node1 { animation: mFloat 3.6s ease-in-out infinite; --fy: -3px; }
+.s-moment .mb-node2 { animation: mFloat 3.6s ease-in-out -1.8s infinite; --fy: -3px; }
+.s-moment .mb-recap { animation: mFloat 4.4s ease-in-out infinite; --fy: -5px; }
+.s-moment .mb-map { animation: mbMap 7s ease-in-out infinite; }
+@keyframes mbDraw { 0% { stroke-dashoffset: 1; } 40%, 75% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -1; } }
+@keyframes mbRing { 0% { opacity: 0.9; transform: scale(1); } 45%, 100% { opacity: 0; transform: scale(2); } }
+@keyframes mbMap { 0%, 100% { opacity: 1; } 50% { opacity: 0.75; } }
+/* Job: 칩에 빛이 차례로 지나가고(한 개씩 살짝 밝아짐), 마케팅 칩은 숨 쉬듯 빛남, 카드는 떠 있음 */
+.s-moment .mj-chip:not(.is-on) { animation: mjChip 5.6s ease-in-out infinite; }
+.s-moment .mj-row:first-child .mj-chip:nth-child(2) { animation-delay: .35s; }
+.s-moment .mj-row:first-child .mj-chip:nth-child(3) { animation-delay: .7s; }
+.s-moment .mj-row:first-child .mj-chip:nth-child(4) { animation-delay: 1.05s; }
+.s-moment .mj-row:nth-child(2) .mj-chip:nth-child(2) { animation-delay: 1.6s; }
+.s-moment .mj-row:nth-child(2) .mj-chip:nth-child(3) { animation-delay: 1.95s; }
+.s-moment .mj-row:nth-child(2) .mj-chip:nth-child(4) { animation-delay: 2.3s; }
+.s-moment .mj-chip.is-on { animation: mjOn 2.8s ease-in-out infinite; }
+.s-moment .mj-wrap { --fy: -5px; --sx: 0px; --sr: -1deg; animation: mSway 4.8s ease-in-out infinite; }
+@keyframes mjChip { 0%, 16%, 100% { background-color: #ffffff14; color: #ffffffb3; } 8% { background-color: #ffffff2e; color: #ffffffe6; } }
+@keyframes mjOn { 0%, 100% { box-shadow: 0 8px 20px #2e6bff73; } 50% { box-shadow: 0 8px 28px #2e6bffb3, 0 0 0 4px #2f6bff33; } }
+/* Test: 문항 카드가 떠 있고, 정답(B)이 숨 쉬듯 강조, 음성 파형이 말하듯 움직임 */
+.s-moment .mt-wrap { --fy: -5px; --sx: 0px; --sr: 1deg; animation: mSway 5s ease-in-out infinite; }
+.s-moment .mt-opt.is-on { animation: mtPick 2.6s ease-in-out infinite; }
+.s-moment .mt-wave__svg path { animation: mtBar 1.4s ease-in-out infinite; }
+@keyframes mtPick { 0%, 100% { box-shadow: 0 0 0 0 #2f6bff00; } 50% { box-shadow: 0 0 0 3px #2f6bff2e; } }
+@keyframes mtBar { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(var(--bs, 1.6)); } }
+
+@media (prefers-reduced-motion: reduce) { .s-moment .m-ill *, .s-moment .m-ill *::before { animation: none !important; } }

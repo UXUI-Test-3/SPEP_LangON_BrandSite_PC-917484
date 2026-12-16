@@ -1,0 +1,48 @@
+/* Figma 644:10111 05 상황 반응 (A) */
+.s-situ { background: #0f1a3d; }
+.s-situ p { margin: 0; }
+/* blob: 원(1118 / 930)에 블러 여백이 포함된 SVG — inset -33.04% / -21.51% */
+.s-situ .st-blob { position: absolute; max-width: none; pointer-events: none; }
+.s-situ .st-blob-1 { left: calc(-158px - 369.43px); top: calc(502px - 369.43px); width: 1856.86px; height: 1856.86px; }
+.s-situ .st-blob-2 { left: calc(1360px - 200px); top: calc(-375px - 200px); width: 1330px; height: 1330px; }
+
+.s-situ .st-ind { position: absolute; left: 40px; top: 375px; width: 16px; display: flex; flex-direction: column; gap: 14px; }
+.s-situ .st-ind i { display: block; width: 16px; height: 2px; background: #ffffff33; }
+.s-situ .st-ind i.on { background: #fff; }
+
+.s-situ .st-head { position: absolute; left: 160px; top: 325px; width: 708px; display: flex; flex-direction: column; gap: 28px; color: #fff; }
+.s-situ .st-title { font-weight: 700; font-size: 52px; line-height: 1.32; letter-spacing: -1.04px; white-space: nowrap; }
+.s-situ .st-desc { font-weight: 400; font-size: 20px; line-height: 1.6; letter-spacing: -0.4px; }
+
+/* pill flow: wrap = Figma 회전 바운딩 박스, 안에서 500px pill 을 가운데 두고 회전 */
+.s-situ .st-wrap { position: absolute; left: 1177px; display: flex; align-items: flex-start; }
+.s-situ .st-w1 { top: 213px; }
+.s-situ .st-w2 { top: 336.403px; padding-left: 60px; }
+.s-situ .st-w3 { top: 459.807px; }
+.s-situ .st-w4 { top: 583.21px; padding-left: 60px; }
+.s-situ .st-box { display: flex; align-items: center; justify-content: center; width: 502.348px; height: 93.403px; }
+.s-situ .st-w4 .st-box { width: 501.25px; height: 84.715px; }
+.s-situ .st-pill { flex: none; width: 500px; display: flex; align-items: center; gap: 18px; padding: 14px 28px 14px 20px; border-radius: 999px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 12px 15px 0 #1a40991f; }
+.s-situ .st-pill p { font-weight: 700; font-size: 27px; line-height: normal; letter-spacing: -0.54px; white-space: nowrap; }
+.s-situ .st-ic { flex: none; display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 24px; }
+.s-situ .st-p1 { transform: rotate(2deg); background: #fffffff5; }
+.s-situ .st-p1 .st-ic { background: #2967ff; }
+.s-situ .st-p1 p { color: #1f5fff; }
+.s-situ .st-p2 { transform: rotate(-2deg); background: #2967ff; }
+.s-situ .st-p2 .st-ic { background: #f5f6f8; }
+.s-situ .st-p2 p { color: #f5f6f8; }
+.s-situ .st-p3 { transform: rotate(2deg); background: linear-gradient(168.6074deg, #3ee6c1 2.603%, #2f6bff 39.838%, #6c9bff 77.074%, #d8f06a 95.691%), #0e1a3a; }
+.s-situ .st-p3 .st-ic { background: #fff; }
+.s-situ .st-p3 p { color: #fff; }
+.s-situ .st-p4 { transform: rotate(-1deg); background: #f5f6f8; }
+.s-situ .st-p4 .st-ic { background: #2967ff; }
+.s-situ .st-p4 p { color: #1f5fff; }
+
+.s-situ .st-arrow { position: absolute; display: flex; align-items: center; justify-content: center; }
+.s-situ .st-arrow img { flex: none; width: 54.81px; height: 66.99px; }
+.s-situ .st-a1 { left: 1658px; top: 271.15px; width: 72.766px; height: 80.607px; }
+.s-situ .st-a1 img { transform: rotate(-17.92deg); }
+.s-situ .st-a2 { left: 1612px; top: 415.145px; width: 67.159px; height: 76.642px; }
+.s-situ .st-a2 img { transform: rotate(11.6deg); }
+.s-situ .st-a3 { left: 1202px; top: 532.145px; width: 79.435px; height: 84.67px; }
+.s-situ .st-a3 img { transform: rotate(152.69deg) scaleY(-1); }
