@@ -1,0 +1,14 @@
+/* LangON PC 브랜드사이트 — 공통 기반 (Figma 644:9919 LangON_Web_통합, 1920 기준)
+ * 페이지는 1920px 디자인 그대로 그리고, 화면 폭에 맞춰 zoom(--z = 화면폭 / 1920)으로 축소 · 확대한다. */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: 'Pretendard Variable', Pretendard, 'Noto Sans KR', sans-serif; color: #111; background: #fff; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+img, svg { display: block; max-width: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; }
+.page { position: relative; width: 1920px; zoom: var(--z, 1); overflow-x: clip; }
+/* 섹션: Figma 섹션 프레임 크기 그대로. 안쪽 요소는 Figma 좌표로 absolute 배치 */
+.sec { position: relative; width: 1920px; overflow: clip; }
+.abs { position: absolute; }
+.f-outfit { font-family: 'Outfit', sans-serif; }
