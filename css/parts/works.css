@@ -1,4 +1,4 @@
-/* 644:10162 06 How it works (B) — 1920 × 1513 */
+/* 644:10162 → 2883:607 06 How it works (B) — 1920 × 1513 */
 .s-works { background: #fff; }
 .s-works .w-head { position: absolute; left: 160px; top: 160px; width: 634px; }
 .s-works .w-eyebrow { display: flex; align-items: center; gap: 6px; height: 22px; font-size: 16px; font-weight: 600; line-height: 1.4; letter-spacing: -0.32px; color: #222; white-space: nowrap; }
@@ -17,7 +17,7 @@
 .s-works .w-vis p { margin: 0; }
 
 /* 01 가이드챗 (644:10197) */
-.s-works .wv-guided { background: linear-gradient(134.87deg, #b648ff -10.035%, #5b52c2 49.451%, #ff40cf 98.122%); }
+.s-works .wv-guided { background: linear-gradient(134.87deg, #0b1b6b -10.035%, #463f9b 49.451%, #408dff 98.122%); }
 .s-works .wg-col { position: absolute; left: 85.07px; top: calc(50% + 0.05px); transform: translateY(-50%); width: 205.547px; display: flex; flex-direction: column; align-items: center; gap: 9.4px; }
 .s-works .wg-turn { width: 100%; display: flex; }
 .s-works .wg-q { display: block; width: 159.957px; height: 30.393px; border: 0.627px solid #e3eaf2; border-radius: 15.04px 15.04px 15.04px 5.013px; background: #ffffffd1; box-shadow: 0 2.507px 10.027px #142e660f; overflow: hidden; position: relative; }
@@ -33,7 +33,7 @@
 .s-works .wg-ko { font-size: 8.147px; font-weight: 400; line-height: 1.45; letter-spacing: -0.1629px; color: #4d5770; opacity: 0.85; white-space: nowrap; }
 
 /* 02 AI 대화 (644:10216) */
-.s-works .wv-ai { background: linear-gradient(135.61deg, #31a2dd 1.432%, #55c99f 55.644%, #d2c125 100%); }
+.s-works .wv-ai { background: linear-gradient(135.61deg, #1158e8 1.432%, #85a2dd 55.644%, #aadbf2 100%); }
 .s-works .wa-col { position: absolute; left: 50%; top: calc(50% + 0.33px); transform: translate(-50%, -50%); width: 197.4px; display: flex; flex-direction: column; gap: 7.222px; }
 .s-works .wa-ai, .s-works .wa-me { border: 0.602px solid #e3eaf2; background: #ffffffd1; filter: drop-shadow(0 2.407px 4.815px #142e660f); padding: 7.222px 9.629px; }
 .s-works .wa-ai { width: 174.53px; display: flex; flex-direction: column; align-items: flex-start; gap: 4.815px; border-radius: 14.1px 14.1px 14.1px 4.7px; }
@@ -45,6 +45,7 @@
 .s-works .wa-me { width: 169.716px; border-radius: 14.1px 14.1px 4.7px 14.1px; }
 .s-works .wa-me p { width: 150.457px; }
 
+.s-works .wv-relay { background: linear-gradient(135.61deg, #23bbbd 1.432%, #8ed4ff 55.644%, #aadbf2 100%); }
 /* 03 릴레이 (644:10228): 요소 좌표 = Figma 644:10232(305 × 371.78, 가운데) 기준 + (36, -58) */
 .s-works .wr-bg { position: absolute; left: -127px; top: -134px; width: 630px; height: 524px; }
 .s-works .wr-cardwrap { position: absolute; left: 44.26px; top: 41.83px; width: 296.769px; height: 171.686px; display: flex; align-items: center; justify-content: center; }
