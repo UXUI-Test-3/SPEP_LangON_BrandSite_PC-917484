@@ -17,7 +17,7 @@
 .gnb__item.is-inline { position: relative; top: auto; }
 .gnb__link { display: flex; align-items: center; gap: 4px; font-size: 16px; font-weight: 500; line-height: 20px; letter-spacing: -0.32px; white-space: nowrap; }
 .gnb__link svg, .gnb__lang svg, .gnb__acct { flex: none; display: block; }
-.gnb__util { position: absolute; left: 1474px; top: 27px; height: 42px; display: flex; align-items: center; gap: 20px; }
+.gnb__util { position: absolute; right: 160px; top: 27px; height: 42px; display: flex; align-items: center; gap: 20px; }
 .gnb__lang, .gnb__login { display: flex; align-items: center; gap: 4px; font-size: 16px; font-weight: 500; line-height: 19px; letter-spacing: -0.32px; color: inherit; white-space: nowrap; }
 .gnb__cta { display: flex; align-items: center; height: 42px; padding: 12px 22px; border-radius: 999px; background: #2f6bff; font-size: 15px; font-weight: 700; line-height: 18px; letter-spacing: -0.3px; color: #fff; white-space: nowrap; transition: background-color .3s; }
 .gnb__cta:hover { background: #1f5ae8; }
@@ -111,3 +111,9 @@
 /* 줄 단위 마스크 리빌 (motion.js splitLines 가 h1·h2 를 .ln > span 으로 나눔) */
 .ln { display: block; clip-path: inset(-0.1em -100vw -0.16em -100vw); }
 .ln > span { display: block; }
+
+/* 히어로 GNB (WebHeader Theme=Dark 2532:8468): 지구본 아이콘 · 아이콘 없는 로그인(SemiBold) */
+.gnb:not(.is-hero) .gnb__lang .gnb__globe { display: none; }
+.gnb.is-hero .gnb__globe { display: block; }
+.gnb.is-hero .gnb__lang-txt, .gnb.is-hero .gnb__drop, .gnb.is-hero .gnb__acct { display: none; }
+.gnb.is-hero .gnb__login { font-weight: 600; }
