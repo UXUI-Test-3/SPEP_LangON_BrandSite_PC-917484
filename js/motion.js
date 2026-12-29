@@ -11,12 +11,16 @@
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
   const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
 
-  /* ---------- 1. 1920 캔버스 (fit.js 와 같은 계산) ---------- */
-  const zoom = () => window.innerWidth / 1920;
+  /* ---------- 1. 1800 기준 캔버스 (fit.js 와 같은 계산) — 콘텐츠는 가운데 1920 좌표 무대, 배경은 화면 끝까지 ---------- */
+  const BASE = 1800;
+  const zoom = () => Math.min(1, window.innerWidth / BASE);
+  const wd = () => window.innerWidth / zoom();            // 페이지 폭 (디자인 px, 1800 이상)
   const vhd = () => window.innerHeight / zoom();          // 화면 높이 (디자인 px)
   const fit = () => Math.min(1, vhd() / 1080);            // 1080 프레임 축소 비율
   function fitCanvas() {
     root.style.setProperty('--z', zoom());
+    root.style.setProperty('--wd', `${wd()}px`);
+    root.style.setProperty('--ox', `${(wd() - 1920) / 2}px`);
     root.style.setProperty('--vhd', `${vhd()}px`);
     root.style.setProperty('--fit', fit());
   }
@@ -41,33 +45,26 @@
 
   /* ---------- 2. 헤더 · 인디케이터 ---------- */
   let syncChrome = () => {};
+  let heroOn = true;   // 00 Intro · 01 Hero 가 화면에 있는 동안 (introScene 이 갱신)
+  const HERO_END = 200; // 인트로 장면에서 Hero 내용이 다 사라지는 시점 (introScene 단위)
   function setupChrome() {
     const gnb = $('#gnb');
     const bars = $$('#indicator li');
     const ind = $('#indicator');
     const sections = $$('[data-theme]');
     const secAt = (y) => sections.find((s) => { const r = s.getBoundingClientRect(); return r.top <= y && r.bottom > y; }) || null;
-    let lastY = window.scrollY;
+    // GNB 는 항상 상단 고정: 히어로(heroOn)일 때만 투명 · 흰 글자(1087:76179), 그 외는 흰 배경(1087:76329)
     syncChrome = () => {
-      const y = window.scrollY;
       const top = secAt(48 * zoom());                       // 헤더 높이 가운데
       const mid = secAt(window.innerHeight / 2) || top;     // 인디케이터는 화면 가운데 섹션 기준
-      const dark = top ? top.dataset.theme === 'dark' : true;
-      gnb.classList.toggle('is-dark', dark);
-      gnb.classList.toggle('is-solid', !dark && y > 10);
+      gnb.classList.toggle('is-hero', heroOn);
       if (mid) {
         const n = Number(mid.dataset.ind) || 1;
         bars.forEach((b, i) => b.classList.toggle('is-on', i === n - 1));
         ind.classList.toggle('is-dark', mid.dataset.theme === 'dark');
       }
     };
-    const update = () => {
-      const y = window.scrollY;
-      if (y > lastY + 2 && y > 120) gnb.classList.add('is-hidden');
-      else if (y < lastY - 2 || y <= 120) gnb.classList.remove('is-hidden');
-      lastY = y;
-      syncChrome();
-    };
+    const update = () => syncChrome();
     ScrollTrigger.create({ start: 0, end: 'max', onUpdate: update, onRefresh: update });
     update();
   }
@@ -118,9 +115,9 @@
       .fromTo('#heroLogo svg', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 0.2)
       .to('#heroLogo .logo-sw__knob', { x: LOGO_KNOB_ON_X, duration: 0.55, ease: 'power3.inOut' }, 1.5)
       .to('#heroLogo .logo-sw__track', { fill: '#2667EA', duration: 0.45, ease: 'power1.inOut' }, 1.55)
-      // 헤더: 투명도는 #gnb, 이동은 안쪽 요소에만 (is-hidden 의 CSS transform 과 겹치지 않게)
+      // 헤더: 투명도는 #gnb, 이동은 안쪽 요소에만
       .from('#gnb', { autoAlpha: 0, duration: 1, clearProps: 'opacity,visibility' }, 0.7)
-      .from(['#gnb .gnb__logo', '#gnb .gnb__link', '#gnb .gnb__cta'], { y: -16, duration: 1, clearProps: 'transform' }, 0.7)
+      .from(['#gnb .gnb__logo', '#gnb .gnb__link', '#gnb .gnb__util'], { y: -16, duration: 1, clearProps: 'transform' }, 0.7)
       .from('#indicator', { autoAlpha: 0, duration: 1 }, 0.9);
 
     // 시간으로 Hero 재생. 그 전에 스크롤하면 바로 재생
@@ -154,7 +151,7 @@
     const circle = $('#circle');
     const CX = 960;
     const CY = 540 + 600;                                             // .in-circle 은 위아래 600 여유
-    const rStart = () => Math.hypot(960, vhd() / fit() / 2) + 40;     // 화면 모서리까지 덮는 반지름
+    const rStart = () => Math.hypot(wd() / fit() / 2, vhd() / fit() / 2) + 40;     // 화면 모서리까지 덮는 반지름 (넓은 화면 포함)
     const R_END = 380;
     const state = { r: rStart() };
     let blueOn = false;
@@ -190,9 +187,10 @@
     const B = 1250;   // 원이 다시 커짐
     const C = 1800;   // 블루 화면으로 교체
     const master = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: pinScrub(sec, {
-      onRefresh: apply,
+      onRefresh: (self) => { heroOn = self.progress * END < HERO_END; apply(); },
       onUpdate: (self) => {
         const t = self.progress * END;
+        heroOn = t < HERO_END;
         blueOn = t > C + 120;
         phase = t < 120 ? 1 : (blueOn ? 3 : 2);
         apply();
@@ -431,10 +429,13 @@
   const CAPS_LOOP_SEC = 48;
   function capsules() {
     const strip = $('#caps .c-strip');
+    // 넓은 화면에서도 띠가 끊기지 않도록 앞뒤로 한 벌씩 더 복제 (-1 · +1 · +2 벌)
     $$('.c-cap', strip).forEach((c) => {
-      const copy = c.cloneNode(true);
-      copy.style.left = `${parseFloat(c.style.left) + CAPS_LOOP_W}px`;
-      strip.appendChild(copy);
+      [-1, 1, 2].forEach((k) => {
+        const copy = c.cloneNode(true);
+        copy.style.left = `${parseFloat(c.style.left) + CAPS_LOOP_W * k}px`;
+        strip.appendChild(copy);
+      });
     });
     gsap.from(strip, { autoAlpha: 0, y: 60, duration: 1.3, ease: 'expo.out', scrollTrigger: { trigger: '#caps', start: 'top 85%' } });
     if (reduce) return;

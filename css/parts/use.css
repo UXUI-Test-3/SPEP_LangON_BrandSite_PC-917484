@@ -36,7 +36,7 @@
 .s-use .u-ind i.on { background: #fff; }
 
 /* 섹션 헤드 */
-.s-use .u-head { position: absolute; left: 50%; top: 160px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.s-use .u-head { position: absolute; left: 50%; top: 120px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 30px; }
 .s-use .u-head__logo { width: 195.055px; height: 60px; display: flex; align-items: center; justify-content: center; }
-.s-use .u-head__title { font-weight: 700; font-size: 56px; line-height: normal; letter-spacing: -1.12px; text-align: center; white-space: nowrap; }
-.s-use .u-head__desc { font-weight: 400; font-size: 20px; line-height: 1.65; letter-spacing: -0.4px; text-align: center; white-space: nowrap; }
+.s-use .u-head__title { font-weight: 700; font-size: 54px; line-height: 1.24; letter-spacing: -1.08px; text-align: center; white-space: nowrap; }
+.s-use .u-head__desc { font-weight: 400; font-size: 16px; line-height: 1.4; letter-spacing: -0.32px; text-align: center; white-space: nowrap; }

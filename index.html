@@ -8,23 +8,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" />
-  <link rel="stylesheet" href="css/base.css?v=20261217142340" />
-  <link rel="stylesheet" href="css/parts/intro.css?v=20261217142340" />
-  <link rel="stylesheet" href="css/parts/compare.css?v=20261217142340" />
-  <link rel="stylesheet" href="css/parts/situ.css?v=20261217142340" />
-  <link rel="stylesheet" href="css/parts/works.css?v=20261217142340" />
-  <link rel="stylesheet" href="css/parts/caps.css?v=20261217142340" />
-  <link rel="stylesheet" href="css/parts/moment.css?v=20261217142340" />
-  <link rel="stylesheet" href="css/parts/use.css?v=20261217142340" />
-  <link rel="stylesheet" href="css/parts/contact.css?v=20261217142340" />
-  <link rel="stylesheet" href="css/parts/footer.css?v=20261217142340" />
-  <script src="js/fit.js?v=20261217142340"></script>
+  <link rel="stylesheet" href="css/base.css?v=20261229130556" />
+  <link rel="stylesheet" href="css/parts/intro.css?v=20261229130556" />
+  <link rel="stylesheet" href="css/parts/compare.css?v=20261229130556" />
+  <link rel="stylesheet" href="css/parts/situ.css?v=20261229130556" />
+  <link rel="stylesheet" href="css/parts/works.css?v=20261229130556" />
+  <link rel="stylesheet" href="css/parts/caps.css?v=20261229130556" />
+  <link rel="stylesheet" href="css/parts/moment.css?v=20261229130556" />
+  <link rel="stylesheet" href="css/parts/use.css?v=20261229130556" />
+  <link rel="stylesheet" href="css/parts/contact.css?v=20261229130556" />
+  <link rel="stylesheet" href="css/parts/footer.css?v=20261229130556" />
+  <script src="js/fit.js?v=20261229130556"></script>
 </head>
 <body>
 <!-- Figma 644:9919 LangON_Web_통합 (1920 × 11511) -->
 <div class="page" id="page">
 <!-- GNB (644:9922) — 화면 상단 고정. 로고는 build.py 가 SVG 를 인라인으로 넣어 글자색을 테마에 맞춰 바꿈 -->
-<header class="gnb is-dark" id="gnb">
+<header class="gnb is-hero" id="gnb">
+  <div class="stage gnb__in">
   <a class="gnb__logo" href="#intro" aria-label="LangON"><svg aria-hidden="true" preserveAspectRatio="none" overflow="visible" style="display: block;" width="225.164" height="45.0909" viewBox="0 0 225.164 45.0909" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="LangON_Logo_&#235;&#148;&#148;&#236;&#158;&#144;&#236;&#157;&#184;&#237;&#152;&#149;_&#234;&#176;&#128;&#235;&#161;&#156;&#237;&#152;&#149;">
 <path id="wordmark" d="M224.489 36.0963L220.509 36.108L204.288 16.7102V36.0963L199.203 36.108V7.19161H203.054L219.438 27.02L219.45 7.19161H224.489V36.0963Z" fill="white"/>
@@ -62,13 +63,24 @@
 </svg>
 </a>
   <nav class="gnb__nav" aria-label="주요 메뉴">
-    <a class="gnb__link" href="#" style="left:1031px">서비스</a>
-    <a class="gnb__link" href="#" style="left:1141px">학습법</a>
-    <a class="gnb__link" href="#" style="left:1251px">코스</a>
-    <a class="gnb__link" href="#" style="left:1361px">요금제</a>
-    <a class="gnb__link" href="#" style="left:1471px">기업 교육</a>
+    <div class="gnb__item" style="left:490px">
+      <button class="gnb__link gnb__trigger" type="button" aria-expanded="false" aria-controls="ddService">서비스 소개<svg class="gnb__chev" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.68792 12.406C9.59069 12.3713 9.50042 12.3122 9.41708 12.2289L5.58375 8.39556C5.43097 8.24278 5.35111 8.05181 5.34417 7.82264C5.33722 7.59348 5.41708 7.39556 5.58375 7.22889C5.73653 7.07611 5.93097 6.99972 6.16708 6.99972C6.40319 6.99972 6.59764 7.07611 6.75042 7.22889L10.0004 10.4581L13.2504 7.22889C13.4032 7.07611 13.5942 6.99625 13.8233 6.98931C14.0525 6.98236 14.2504 7.06222 14.4171 7.22889C14.5699 7.38167 14.6462 7.57611 14.6462 7.81222C14.6462 8.04834 14.5699 8.24278 14.4171 8.39556L10.5837 12.2289C10.5004 12.3122 10.4101 12.3713 10.3129 12.406C10.2157 12.4407 10.1115 12.4581 10.0004 12.4581C9.88931 12.4581 9.78514 12.4407 9.68792 12.406Z" fill="currentColor"/></svg></button>
+      <ul class="gnb__menu" id="ddService" role="menu" aria-label="서비스 소개"><li><a href="#">SPEP LangON</a></li><li><a href="#">자주 묻는 질문</a></li></ul>
+    </div>
+    <div class="gnb__item" style="left:658px">
+      <button class="gnb__link gnb__trigger" type="button" aria-expanded="false" aria-controls="ddBiz">비즈니스/제휴<svg class="gnb__chev" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.68792 12.406C9.59069 12.3713 9.50042 12.3122 9.41708 12.2289L5.58375 8.39556C5.43097 8.24278 5.35111 8.05181 5.34417 7.82264C5.33722 7.59348 5.41708 7.39556 5.58375 7.22889C5.73653 7.07611 5.93097 6.99972 6.16708 6.99972C6.40319 6.99972 6.59764 7.07611 6.75042 7.22889L10.0004 10.4581L13.2504 7.22889C13.4032 7.07611 13.5942 6.99625 13.8233 6.98931C14.0525 6.98236 14.2504 7.06222 14.4171 7.22889C14.5699 7.38167 14.6462 7.57611 14.6462 7.81222C14.6462 8.04834 14.5699 8.24278 14.4171 8.39556L10.5837 12.2289C10.5004 12.3122 10.4101 12.3713 10.3129 12.406C10.2157 12.4407 10.1115 12.4581 10.0004 12.4581C9.88931 12.4581 9.78514 12.4407 9.68792 12.406Z" fill="currentColor"/></svg></button>
+      <ul class="gnb__menu" id="ddBiz" role="menu" aria-label="비즈니스/제휴"><li><a href="#">B2B 도입문의</a></li></ul>
+    </div>
   </nav>
-  <a class="gnb__cta" href="#">무료 체험</a>
+  <div class="gnb__util">
+    <div class="gnb__item is-inline">
+      <button class="gnb__lang gnb__trigger" type="button" aria-expanded="false" aria-controls="ddLang" aria-label="언어 선택">KOR<svg class="gnb__drop" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M8.60664 10.8575L5.88789 8.13872C5.85039 8.10122 5.82227 8.0606 5.80352 8.01685C5.78477 7.9731 5.77539 7.92622 5.77539 7.87622C5.77539 7.77622 5.80977 7.68872 5.87852 7.61372C5.94727 7.53872 6.03789 7.50122 6.15039 7.50122H11.8504C11.9629 7.50122 12.0535 7.53872 12.1223 7.61372C12.191 7.68872 12.2254 7.77622 12.2254 7.87622C12.2254 7.90122 12.1879 7.98872 12.1129 8.13872L9.39414 10.8575C9.33164 10.92 9.26914 10.9637 9.20664 10.9887C9.14414 11.0137 9.07539 11.0262 9.00039 11.0262C8.92539 11.0262 8.85664 11.0137 8.79414 10.9887C8.73164 10.9637 8.66914 10.92 8.60664 10.8575Z" fill="currentColor"/></svg></button>
+      <ul class="gnb__menu" id="ddLang" role="menu" aria-label="언어 선택"><li><a href="#">한국어</a></li><li><a href="#">English</a></li></ul>
+    </div>
+    <a class="gnb__login" href="#"><svg class="gnb__acct" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M5.3651 15.6749C6.14427 15.0791 7.0151 14.6093 7.9776 14.2655C8.9401 13.9218 9.94844 13.7499 11.0026 13.7499C12.0568 13.7499 13.0651 13.9218 14.0276 14.2655C14.9901 14.6093 15.8609 15.0791 16.6401 15.6749C17.1748 15.0485 17.5911 14.3381 17.8891 13.5437C18.187 12.7492 18.3359 11.9013 18.3359 10.9999C18.3359 8.96797 17.6217 7.23777 16.1932 5.80929C14.7648 4.38082 13.0345 3.66659 11.0026 3.66659C8.97066 3.66659 7.24045 4.38082 5.81198 5.80929C4.38351 7.23777 3.66927 8.96797 3.66927 10.9999C3.66927 11.9013 3.81823 12.7492 4.11615 13.5437C4.41406 14.3381 4.83038 15.0485 5.3651 15.6749ZM8.7224 10.9885C8.10365 10.3697 7.79427 9.60964 7.79427 8.70825C7.79427 7.80686 8.10365 7.04679 8.7224 6.42804C9.34115 5.80929 10.1012 5.49992 11.0026 5.49992C11.904 5.49992 12.6641 5.80929 13.2828 6.42804C13.9016 7.04679 14.2109 7.80686 14.2109 8.70825C14.2109 9.60964 13.9016 10.3697 13.2828 10.9885C12.6641 11.6072 11.904 11.9166 11.0026 11.9166C10.1012 11.9166 9.34115 11.6072 8.7224 10.9885ZM11.0026 20.1666C9.73455 20.1666 8.54288 19.926 7.4276 19.4447C6.31233 18.9635 5.34219 18.3103 4.51719 17.4853C3.69219 16.6603 3.03906 15.6902 2.55781 14.5749C2.07656 13.4596 1.83594 12.268 1.83594 10.9999C1.83594 9.73186 2.07656 8.5402 2.55781 7.42492C3.03906 6.30964 3.69219 5.3395 4.51719 4.5145C5.34219 3.6895 6.31233 3.03638 7.4276 2.55513C8.54288 2.07388 9.73455 1.83325 11.0026 1.83325C12.2707 1.83325 13.4623 2.07388 14.5776 2.55513C15.6929 3.03638 16.663 3.6895 17.488 4.5145C18.313 5.3395 18.9661 6.30964 19.4474 7.42492C19.9286 8.5402 20.1693 9.73186 20.1693 10.9999C20.1693 12.268 19.9286 13.4596 19.4474 14.5749C18.9661 15.6902 18.313 16.6603 17.488 17.4853C16.663 18.3103 15.6929 18.9635 14.5776 19.4447C13.4623 19.926 12.2707 20.1666 11.0026 20.1666ZM13.2943 17.978C14.0123 17.7412 14.6693 17.4013 15.2651 16.9583C14.6693 16.5152 14.0123 16.1753 13.2943 15.9385C12.5762 15.7017 11.8123 15.5833 11.0026 15.5833C10.1929 15.5833 9.42899 15.7017 8.71094 15.9385C7.99288 16.1753 7.33594 16.5152 6.7401 16.9583C7.33594 17.4013 7.99288 17.7412 8.71094 17.978C9.42899 18.2149 10.1929 18.3333 11.0026 18.3333C11.8123 18.3333 12.5762 18.2149 13.2943 17.978ZM11.988 9.69367C12.2477 9.43395 12.3776 9.10547 12.3776 8.70825C12.3776 8.31103 12.2477 7.98256 11.988 7.72284C11.7283 7.46311 11.3998 7.33325 11.0026 7.33325C10.6054 7.33325 10.2769 7.46311 10.0172 7.72284C9.75747 7.98256 9.6276 8.31103 9.6276 8.70825C9.6276 9.10547 9.75747 9.43395 10.0172 9.69367C10.2769 9.95339 10.6054 10.0833 11.0026 10.0833C11.3998 10.0833 11.7283 9.95339 11.988 9.69367Z" fill="currentColor"/></svg>로그인</a>
+    <a class="gnb__cta" href="#">플랜 시작하기</a>
+  </div>
+  </div>
 </header>
 <!-- 화면 고정 인디케이터 (indicator B안) — 섹션마다 data-ind 로 켜짐 -->
 <ol class="indicator is-dark" id="indicator" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ol>
@@ -119,7 +131,7 @@
           </div>
           <div class="in-copy is-white" id="headWhat">
             <p class="in-eyebrow"><img src="assets/top2/dot.svg" alt="" width="7" height="7" />생각에 머물던 영어를 실제 대화로</p>
-            <h2 class="in-title">어떻게 말할지 보다,<br />무엇을 말할지.</h2>
+            <h2 class="in-title">알고 있는 영어가<br />필요한 순간 말이 되도록</h2>
           </div>
         </div>
 
@@ -169,7 +181,7 @@
           <div class="in-hero__copy" id="heroCopy">
             <h1 class="in-hero__title">알고 있는 영어를,<br />말이 되는 영어로.</h1>
             <p class="in-hero__desc">상황에 맞는 한 마디부터 자유로운 대화까지<br />LangON에서 말이 되는 영어를 경험해보세요</p>
-            <a class="in-hero__cta" id="heroCta" href="#">바로 시작하기 →</a>
+            <a class="in-hero__cta" id="heroCta" href="#"><span>바로 시작하기</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.175 13.0001H5C4.71667 13.0001 4.47917 12.9043 4.2875 12.7126C4.09583 12.5209 4 12.2834 4 12.0001C4 11.7168 4.09583 11.4793 4.2875 11.2876C4.47917 11.0959 4.71667 11.0001 5 11.0001H16.175L11.275 6.10011C11.075 5.90011 10.9792 5.66678 10.9875 5.40011C10.9958 5.13344 11.1 4.90011 11.3 4.70011C11.5 4.51678 11.7333 4.42094 12 4.41261C12.2667 4.40428 12.5 4.50011 12.7 4.70011L19.3 11.3001C19.4 11.4001 19.4708 11.5084 19.5125 11.6251C19.5542 11.7418 19.575 11.8668 19.575 12.0001C19.575 12.1334 19.5542 12.2584 19.5125 12.3751C19.4708 12.4918 19.4 12.6001 19.3 12.7001L12.7 19.3001C12.5167 19.4834 12.2875 19.5751 12.0125 19.5751C11.7375 19.5751 11.5 19.4834 11.3 19.3001C11.1 19.1001 11 18.8626 11 18.5876C11 18.3126 11.1 18.0751 11.3 17.8751L16.175 13.0001Z" fill="currentColor"/></svg></a>
           </div>
           <div class="in-hero__foot" id="heroFoot">
             <span>LangON</span>
@@ -185,7 +197,7 @@
 
 <!-- Figma 644:10055 비교 (1920 × 1446) -->
 <section class="sec s-compare" id="compare" data-theme="light" data-ind="4">
-  <div class="cp-frame">
+  <div class="cp-frame"><div class="stage">
   <div class="cp-head">
     <p class="cp-eyebrow"><img src="assets/compare/dot.svg" width="7" height="7" alt="" />LangON Category</p>
     <h2 class="cp-title">영어를 아는 것과<br />쓰는 것은 다르니까.</h2>
@@ -193,7 +205,7 @@
   </div>
   <div class="cp-card">
     <div class="cp-bar">
-      <p class="cp-bar-label"><span class="is-off">기존의 영어 학습</span><span class="is-on">LangON에서의 실전 영어</span></p>
+      <p class="cp-bar-label"><span class="is-off">기존의 영어 학습</span><span class="is-on">LangON의 실전 영어</span></p>
       <button class="cp-tg" id="toggle" type="button" role="switch" aria-checked="false" aria-label="LangON 학습으로 전환"><i></i></button>
     </div>
     <div class="cp-panel">
@@ -238,11 +250,12 @@
   <div class="cp-ind" aria-hidden="true">
     <i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i>
   </div>
-  </div>
+  </div></div>
 </section>
 
 <!-- Figma 3076:3534 05 상황 반응 (A) (1920 × 880) -->
 <section class="sec s-situ" id="situ" data-theme="dark" data-ind="5" style="height:880px">
+<div class="stage">
   <img class="st-blob st-blob-1" src="assets/situ/blob1.svg" width="1856.86" height="1856.86" alt="" />
   <img class="st-blob st-blob-2" src="assets/situ/blob2.svg" width="1330" height="1330" alt="" />
   <div class="st-ind" aria-hidden="true">
@@ -254,22 +267,24 @@
   </div>
   <div class="st-wrap st-w1"><div class="st-box"><div class="st-pill st-p1"><span class="st-ic"><img src="assets/situ/ic-chat.svg" width="26" height="26" alt="" /></span><p>마주친 상황에</p></div></div></div>
   <div class="st-wrap st-w2"><div class="st-box"><div class="st-pill st-p2"><span class="st-ic"><img src="assets/situ/ic-puzzle.svg" width="26" height="26" alt="" /></span><p>핵심 문장을 연결하고</p></div></div></div>
-  <div class="st-wrap st-w3"><div class="st-box"><div class="st-pill st-p3"><span class="st-ic"><img src="assets/situ/ic-mic.svg" width="30" height="30" alt="" /></span><p>다양항 상황에서 활용해요</p></div></div></div>
+  <div class="st-wrap st-w3"><div class="st-box"><div class="st-pill st-p3"><span class="st-ic"><img src="assets/situ/ic-mic.svg" width="30" height="30" alt="" /></span><p>다양한 상황에서 활용해요</p></div></div></div>
   <div class="st-wrap st-w4"><div class="st-box"><div class="st-pill st-p4"><span class="st-ic"><img src="assets/situ/ic-shield.svg" width="26" height="26" alt="" /></span><p>막힘 없는 첫 마디</p></div></div></div>
   <div class="st-arrow st-a1"><img src="assets/situ/arrow1.svg" width="54.81" height="66.99" alt="" /></div>
   <div class="st-arrow st-a2"><img src="assets/situ/arrow2.svg" width="54.81" height="66.99" alt="" /></div>
   <div class="st-arrow st-a3"><img src="assets/situ/arrow3.svg" width="54.81" height="66.99" alt="" /></div>
+</div>
 </section>
 
 <!-- 2883:607 06 How it works (B) -->
 <section class="sec s-works" id="works" data-theme="light" data-ind="6" style="height:1513px">
-  <div class="w-head">
+  <div class="stage w-stage"><div class="w-head">
     <p class="w-eyebrow"><img src="assets/works/eyebrow-dot.svg" alt="" width="7" height="7" />How LangON Works</p>
     <h2 class="w-title">마음껏, 마음대로,<br />언제든 다시 말하면서.</h2>
     <p class="w-desc">처음부터 완벽한 문장을 말할 필요는 없어요.<br />직접 말해보고, 헷갈렸던 표현은 다시 익히고, 다양한 대화에서 활용하며 내 영어를 만들어가요.</p>
-  </div>
+  </div></div>
   <article class="w-panel" style="top:553px">
     <div class="w-block" style="background:#0b1b6b"></div>
+    <div class="stage">
     <span class="w-no">01</span>
     <strong class="w-en">Guided Chat</strong>
     <p class="w-ko">가이드챗</p>
@@ -285,9 +300,11 @@
         </div>
       </div>
     </div>
+    </div>
   </article>
   <article class="w-panel" style="top:873px">
     <div class="w-block" style="background:#1158e8"></div>
+    <div class="stage">
     <span class="w-no">02</span>
     <strong class="w-en">Free Talking</strong>
     <p class="w-ko">AI 대화</p>
@@ -299,9 +316,11 @@
         <div class="wa-ai"><div class="wa-sent"><img src="assets/works/ic-speaker.svg" alt="" width="12.037" height="12.037" /><p>That timeline looks tight. Can we adjust it?</p></div><span class="wa-tr">가/A</span></div>
       </div>
     </div>
+    </div>
   </article>
   <article class="w-panel" style="top:1193px">
     <div class="w-block" style="background:#23bbbd"></div>
+    <div class="stage">
     <span class="w-no">03</span>
     <strong class="w-en">Relay</strong>
     <p class="w-ko">릴레이</p>
@@ -318,12 +337,13 @@
       <img class="wr-line wr-line2" src="assets/works/relay-line2.svg" alt="" width="56.112" height="49.344" />
       <span class="wr-tag wr-tag2">customs</span>
     </div>
+    </div>
   </article>
 </section>
 
 <!-- 644:10246 09 Domain · 순간별 영어 (01 Hero · capsule masks) -->
 <section class="sec s-caps" id="caps" data-theme="light" data-ind="7" style="height:680px" aria-hidden="true">
-  <div class="c-strip">
+  <div class="stage"><div class="c-strip">
     <span class="c-cap" style="left:-60px;top:140px;width:160px;height:340px;border-radius:80px;background:#2967ff"></span>
     <span class="c-cap c-photo" style="left:110px;top:120px;width:320px;height:340px;border-radius:160px"><img src="assets/caps/photo-meeting.png" alt="" width="320" height="340" /></span>
     <span class="c-cap" style="left:440px;top:90px;width:110px;height:380px;border-radius:55px;background:#3ee6c1"></span>
@@ -334,12 +354,12 @@
     <span class="c-cap" style="left:1630px;top:160px;width:90px;height:140px;border-radius:45px;background:#d8f06a"></span>
     <span class="c-cap" style="left:1740px;top:40px;width:140px;height:420px;border-radius:70px;background:#8fd3ff"></span>
     <span class="c-cap" style="left:1900px;top:200px;width:140px;height:300px;border-radius:70px;background:#3ee6c1"></span>
-  </div>
+  </div></div>
 </section>
 
 <!-- 644:10262 09 Domain · 순간별 영어 (For Every Moment) -->
 <section class="sec s-moment" id="moment" data-theme="light" data-ind="7">
-  <div class="m-frame">
+  <div class="m-frame"><div class="stage">
   <div class="m-head">
     <p class="m-eyebrow"><img src="assets/moment/eyebrow-dot.svg" alt="" width="7" height="7" />For Every Moment</p>
     <h2 class="m-title">영어가 필요한 순간은<br />모두 다르니까.</h2>
@@ -428,11 +448,12 @@
     </article>
   </div>
   <div class="m-ind" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="is-on"></i><i></i><i></i><i></i></div>
-  </div>
+  </div></div>
 </section>
 
 <!-- 08 활용 (A) — Figma 644:11331 -->
 <section class="sec s-use" id="use" data-theme="dark" data-ind="8" style="height:1080px">
+<div class="stage">
   <div class="u-col">
     <div class="u-phrase" style="left:-28.75px;top:466.37px;transform:rotate(-3deg)">
       <div class="u-phrase__in">
@@ -455,16 +476,16 @@
       <p class="u-tile__t">AI 자유대화</p>
     </div>
     <div class="u-tile u-tile--flex" style="left:655.94px;top:717.57px;transform:rotate(-8deg)">
-      <img src="assets/use/ic-gauge.svg" alt="" width="137.554" height="137.554" />
-      <p class="u-tile__t">레벨 진단</p>
+      <img src="assets/use/ic-situation.svg" alt="" width="137.554" height="137.554" />
+      <p class="u-tile__t">상황별 실전 표현</p>
     </div>
     <div class="u-tile" style="left:1134.25px;top:707.15px;transform:rotate(8deg)">
-      <img class="u-tile__ic" src="assets/use/ic-calendar.svg" alt="" width="137.554" height="137.554" />
-      <p class="u-tile__t">복습 알림</p>
+      <img class="u-tile__ic" src="assets/use/ic-tune.svg" alt="" width="137.554" height="137.554" />
+      <p class="u-tile__t">맞춤 학습 설정</p>
     </div>
     <div class="u-tile u-tile--flex" style="left:1648.75px;top:713.11px;transform:rotate(-6deg)">
-      <img src="assets/use/ic-sparkle.svg" alt="" width="137.554" height="137.554" />
-      <p class="u-tile__t">표현 노트</p>
+      <img src="assets/use/ic-book.svg" alt="" width="137.554" height="137.554" />
+      <p class="u-tile__t">나만의 학습 가이드</p>
     </div>
   </div>
   <img class="u-spark" style="left:279px;top:360px" src="assets/use/sparkle-lg.svg" alt="" width="134" height="134" />
@@ -476,10 +497,13 @@
     <h2 class="u-head__title">다양한 상황에서<br />활용해요</h2>
     <p class="u-head__desc">외우는 게 아니라 말해보는 AI 영어 앱, LangON</p>
   </div>
+</div>
 </section>
 
 <!-- Start Speaking (Top) — Figma 644:11402 -->
 <section class="sec s-contact" id="contact" data-theme="dark" data-ind="9" style="height:1080px">
+  <div class="c-fade" aria-hidden="true"></div>
+<div class="stage">
   <div class="c-waves" aria-hidden="true">
     <img style="left:334px;top:29px" src="assets/contact/wave1.svg" alt="" width="1252.67" height="856.713" />
     <img style="left:597.41px;top:637.05px" src="assets/contact/wave2.svg" alt="" width="797.405" height="275.891" />
@@ -487,16 +511,15 @@
   </div>
   <img class="c-glow" src="assets/contact/glow.svg" alt="" width="3902" height="2484" />
   <div class="c-ind" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div>
-  <div class="c-fade" aria-hidden="true"></div>
   <div class="c-head">
     <div class="c-head__txt">
       <div class="c-head__top">
-        <p class="c-eyebrow"><img src="assets/contact/dot.svg" alt="" width="7" height="7" />Start Speaking</p>
+        <p class="c-eyebrow"><img src="assets/contact/dot.svg" alt="" width="7" height="7" />LangON</p>
         <h2 class="c-title">이제, 영어가 입 밖으로<br />나올 차례.</h2>
       </div>
       <p class="c-desc">생각에 머물던 영어를 실제 대화로,<br />SPEP LangON과 함께 시작해 보세요.</p>
     </div>
-    <a class="c-btn" href="#"><span>바로 시작하기</span><b>+</b></a>
+    <a class="c-btn" href="#"><span>바로 시작하기</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.175 13.0001H5C4.71667 13.0001 4.47917 12.9043 4.2875 12.7126C4.09583 12.5209 4 12.2834 4 12.0001C4 11.7168 4.09583 11.4793 4.2875 11.2876C4.47917 11.0959 4.71667 11.0001 5 11.0001H16.175L11.275 6.10011C11.075 5.90011 10.9792 5.66678 10.9875 5.40011C10.9958 5.13344 11.1 4.90011 11.3 4.70011C11.5 4.51678 11.7333 4.42094 12 4.41261C12.2667 4.40428 12.5 4.50011 12.7 4.70011L19.3 11.3001C19.4 11.4001 19.4708 11.5084 19.5125 11.6251C19.5542 11.7418 19.575 11.8668 19.575 12.0001C19.575 12.1334 19.5542 12.2584 19.5125 12.3751C19.4708 12.4918 19.4 12.6001 19.3 12.7001L12.7 19.3001C12.5167 19.4834 12.2875 19.5751 12.0125 19.5751C11.7375 19.5751 11.5 19.4834 11.3 19.3001C11.1 19.1001 11 18.8626 11 18.5876C11 18.3126 11.1 18.0751 11.3 17.8751L16.175 13.0001Z" fill="currentColor"/></svg></a>
   </div>
   <a class="c-card" href="#" style="left:936px;top:157px;width:824px">
     <img class="c-card__plus-bg" style="left:763px" src="assets/contact/plus-circle.svg" alt="" width="32" height="32" />
@@ -519,11 +542,13 @@
     <strong class="c-card__t">이메일 문의</strong>
     <p class="c-card__d">help@spepplus.com</p>
   </a>
+</div>
 </section>
 
 <!-- 10 Footer (B) — Figma 644:11462 -->
 <footer class="sec s-footer" id="footer" data-theme="dark" data-ind="9" style="height:497px">
   <div class="f-fade" aria-hidden="true"></div>
+<div class="stage">
   <img class="f-glow" src="assets/footer/glow.svg" alt="" width="2150" height="1565" />
   <div class="f-left">
     <div class="f-left__top">
@@ -536,11 +561,15 @@
     <div class="f-cols">
       <div class="f-col">
         <p class="f-col__h">서비스 소개</p>
-        <ul class="f-col__l"><li><a href="#">SPEP LangON</a></li><li><a href="#">사용자 후기</a></li><li><a href="#">자주 묻는 질문</a></li><li><a href="#">iOS 앱</a></li><li><a href="#">Android 앱</a></li></ul>
+        <ul class="f-col__l"><li><a href="#">SPEP LangON</a></li><li><a href="#">자주 묻는 질문</a></li></ul>
       </div>
       <div class="f-col">
         <p class="f-col__h">비즈니스/제휴</p>
         <ul class="f-col__l"><li><a href="#">B2B 도입문의</a></li><li><a href="#">B2B 기업 코드</a></li></ul>
+      </div>
+      <div class="f-col">
+        <p class="f-col__h">앱 다운로드</p>
+        <ul class="f-col__l"><li><a href="#">iOS 앱</a></li><li><a href="#">Android 앱</a></li></ul>
       </div>
       <div class="f-col">
         <p class="f-col__h">고객센터</p>
@@ -555,11 +584,13 @@
     </div>
     <div class="f-links"><a class="is-strong" href="#">개인정보 처리방침</a><a href="#">서비스 이용약관</a><a href="#">공지사항</a></div>
   </div>
+</div>
 </footer>
 
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="js/motion.js?v=20261217142340"></script>
+<script src="js/gnb.js?v=20261229130556"></script>
+<script src="js/motion.js?v=20261229130556"></script>
 </body>
 </html>

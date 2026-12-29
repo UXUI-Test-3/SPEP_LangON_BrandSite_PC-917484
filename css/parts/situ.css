@@ -10,9 +10,9 @@
 .s-situ .st-ind i { display: block; width: 16px; height: 2px; background: #ffffff33; }
 .s-situ .st-ind i.on { background: #fff; }
 
-.s-situ .st-head { position: absolute; left: 160px; top: 325px; width: 708px; display: flex; flex-direction: column; gap: 28px; color: #fff; }
-.s-situ .st-title { font-weight: 700; font-size: 52px; line-height: 1.32; letter-spacing: -1.04px; white-space: nowrap; }
-.s-situ .st-desc { font-weight: 400; font-size: 20px; line-height: 1.6; letter-spacing: -0.4px; }
+.s-situ .st-head { position: absolute; left: 160px; top: 336px; width: 708px; display: flex; flex-direction: column; gap: 30px; color: #fff; }
+.s-situ .st-title { font-weight: 700; font-size: 54px; line-height: 1.24; letter-spacing: -1.08px; white-space: nowrap; }
+.s-situ .st-desc { font-weight: 400; font-size: 16px; line-height: 1.4; letter-spacing: -0.32px; }
 
 /* pill flow: wrap = Figma 회전 바운딩 박스, 안에서 700px pill 을 가운데 두고 회전 (3081:3651) */
 .s-situ .st-wrap { position: absolute; left: 897px; display: flex; align-items: flex-start; }

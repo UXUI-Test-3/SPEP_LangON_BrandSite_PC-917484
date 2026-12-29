@@ -3,10 +3,10 @@
 .s-compare { background: #f3f3f4; height: calc(1446px + 1500px); overflow: visible; }
 .s-compare .cp-frame { position: sticky; top: calc(var(--vhd, 1080px) / 2 - 880.5px); height: 1446px; overflow: clip; }
 .s-compare p { margin: 0; }
-.s-compare .cp-head { position: absolute; left: 643px; top: 150px; width: 634px; display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center; }
-.s-compare .cp-eyebrow { display: flex; align-items: center; gap: 6px; font-weight: 600; font-size: 16px; line-height: normal; letter-spacing: -0.32px; color: #222; white-space: nowrap; }
-.s-compare .cp-title { font-weight: 700; font-size: 52px; line-height: 1.32; letter-spacing: -1.04px; color: #222; white-space: nowrap; }
-.s-compare .cp-desc { font-weight: 400; font-size: 18px; line-height: 1.65; letter-spacing: -0.36px; color: #555; white-space: nowrap; }
+.s-compare .cp-head { position: absolute; left: 610px; top: 150px; width: 700px; display: flex; flex-direction: column; align-items: center; gap: 30px; text-align: center; }
+.s-compare .cp-eyebrow { display: flex; align-items: center; gap: 6px; font-weight: 600; font-size: 20px; line-height: 24px; letter-spacing: -0.4px; color: #222; white-space: nowrap; }
+.s-compare .cp-title { font-weight: 700; font-size: 54px; line-height: 1.24; letter-spacing: -1.08px; color: #222; white-space: nowrap; }
+.s-compare .cp-desc { font-weight: 400; font-size: 16px; line-height: 1.4; letter-spacing: -0.32px; color: #555; white-space: nowrap; }
 
 .s-compare .cp-card { position: absolute; left: 360px; top: 465px; width: 1200px; height: 831px; padding: 32px 48px; display: flex; flex-direction: column; gap: 48px; background: #fff; border-radius: 60px; overflow: clip; }
 .s-compare .cp-bar { display: flex; align-items: center; justify-content: space-between; height: 52px; flex-shrink: 0; }
@@ -46,7 +46,7 @@
 .s-compare .cp-on-photo { position: absolute; left: 60px; top: 60px; width: 483px; height: 313px; border-radius: 59.32px; overflow: clip; }
 .s-compare .cp-on-photo img { width: 100%; height: 100%; object-fit: cover; }
 .s-compare .cp-on-pill { position: absolute; left: 24px; top: 24px; padding: 24px 46px; border-radius: 999px; background: #2967ff; font-weight: 700; font-size: 29px; line-height: normal; letter-spacing: -0.58px; color: #fff; white-space: nowrap; }
-.s-compare .cp-on-bubble { position: absolute; left: 502px; top: 89px; width: 499.036px; height: 247.122px; padding: 38.335px 90.361px; display: flex; flex-direction: column; gap: 13.691px; border-radius: 683.865px; background: #2967ff; color: #fff; }
+.s-compare .cp-on-bubble { position: absolute; left: 502px; top: 89px; width: 499.036px; height: 247.122px; padding: 38.335px 90.361px; display: flex; flex-direction: column; gap: 13.691px; border-radius: 683.865px; background: #000b25; color: #fff; }
 .s-compare .cp-on-label { font-weight: 700; font-size: 11.637px; line-height: 1.4; letter-spacing: 0.6982px; white-space: nowrap; }
 .s-compare .cp-on-en { font-weight: 700; font-size: 32.858px; line-height: 1.2; letter-spacing: -0.6572px; white-space: nowrap; }
 .s-compare .cp-on-en span { color: #9af5dd; }
